@@ -4,8 +4,8 @@
 - [Home](https://github.com/2110336-2565-2/cu-freelance-library/wiki)
 
 ## Domain
-- [Common Entity](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Common-Entity)
-- [Common DTO](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Common-DTO)
+- [Base Entity](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Common-Entity)
+- [Base DTO](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Common-DTO)
 
 ## Repository
 - [Opensearch Repository](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Opensearch-Repository)
