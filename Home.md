@@ -2,7 +2,7 @@
 
 This repository is the go library of CU Freelance Project
 
-## This library contains
+## This library contains (v1.2.0)
 
 1. Logger
 1. Init Connection
