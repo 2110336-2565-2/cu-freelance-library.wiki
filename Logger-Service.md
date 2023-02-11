@@ -6,7 +6,7 @@ Logger is the service that print the system log when has the incoming event for 
 ## Why need logger
 We need logger for push the system logged for monitoring when the service do some event or the service got an error, so we can tracking the source of problem
 
-## Getting Start
+# Getting Start
 
 You can initialize the logger by **NewLogger** method 
 
