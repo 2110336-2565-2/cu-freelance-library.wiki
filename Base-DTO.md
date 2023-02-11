@@ -1,4 +1,5 @@
 # About DTO
+Data Transfer Object is the object use for represent the attribute between the service
 
 # Getting Start
 
