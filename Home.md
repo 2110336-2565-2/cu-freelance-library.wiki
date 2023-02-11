@@ -1,8 +1,8 @@
-Welcome to the cu-freelance-library wiki!
+# Welcome to the CU Freelance GO Library wiki!
 
 This repository is the go library of CU Freelance Project
 
-This library contains
+## This library contains
 
 1. Logger
 1. Init Connection
