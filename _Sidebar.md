@@ -1,16 +1,16 @@
-# Overview
+# Table of Contents
+
+## Overview
 - Home
 
-# Library
-
-### Domain
+## Domain
 - Common Entity
 - Common DTO
 
-### Repository
+## Repository
 - Opensearch Repository
 
-### Utils
+## Utils
 - Logger
 - Utils Function
 - Service Connection
