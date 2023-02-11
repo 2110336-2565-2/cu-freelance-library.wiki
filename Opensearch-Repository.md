@@ -4,7 +4,7 @@ Opensearch repository is the interface repository for query the data from opense
 # Getting Start
 
 ## Initialization
-Opensearch repository can be initialize by **NewOpenSearchRepository** method with the ** OpensearchDocumentAble** entity
+Opensearch repository can be initialize by **NewOpenSearchRepository** method with the **OpensearchDocumentAble** entity
 
 ```go
 repo := gosdk.NewOpenSearchRepository[*portfolio.Portfolio](*Logger, *OpensearchClient)
