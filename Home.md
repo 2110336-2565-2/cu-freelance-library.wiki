@@ -15,6 +15,7 @@ This repository is the go library of CU Freelance Project
 * Logger
 * Utils Function
 * Service Connection
+* Subscriber
 
 
 last update 11 Feb 2023
