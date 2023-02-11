@@ -1,0 +1,14 @@
+Welcome to the cu-freelance-library wiki!
+
+This repository is the go library of CU Freelance Project
+
+This library contains
+
+1. Logger
+1. Init Connection
+1. Utils Function
+1. Opensearch Repository
+1. Common Entity
+1. Common DTO
+
+last update 11 Feb 2023
