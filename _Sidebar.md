@@ -1,8 +1,7 @@
 # Overview
 - Home
 
-# Logger
-
-# Connection
-
-# Opensearch Repository
+# Library
+- Logger
+- Service Connection
+- Opensearch Repository
