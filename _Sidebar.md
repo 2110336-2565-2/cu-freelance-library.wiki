@@ -14,4 +14,5 @@
 - [Logger Service](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Logger-Service)
 - [Utils Function](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Utils-Function)
 - [Service Connection](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Service-Connection)
+- [Subscriber](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Subscriber)
 
