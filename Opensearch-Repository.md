@@ -116,7 +116,7 @@ if err := repo.Search(indexName, *request, *result, *paginationMetadata); err !=
 | indexName          | the name of index                                                          | my-index-1 |
 | request            | the search request for convert to JSON in format `*map[string]interface{}` |            |
 | result             | the `*map[string]interface{}` for search result                            |            |
-| paginationMetadata | the `PaginationMetadata` from `Common Entity`                              |            |
+| paginationMetadata | the `PaginationMetadata` from `Base Entity`                                |            |
 
 
 ### Suggestion
