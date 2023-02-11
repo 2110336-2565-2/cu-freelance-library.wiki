@@ -11,11 +11,18 @@ repo := gosdk.NewOpenSearchRepository[*portfolio.Portfolio](*Logger, *Opensearch
 ```
 
 ## Configuration
+### Parameters
 
 | name              | description                                      |
 |-------------------|--------------------------------------------------|
 | Logger            | the logger service                               |
 | Opensearch Client | the client  of the opensearch for calling an API |
+
+### Return
+
+| name | description                        | example |
+|------|------------------------------------|---------|
+| repo | the opensearch repository instance |         |
 
 ## Types
 
