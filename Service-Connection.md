@@ -153,3 +153,4 @@ type OpensearchConfig struct {
 | Host     | The host of the Opensearch in format ` http://hostname:port ` | http://localhost:9200 |
 | Username | Username of Opensearch                                        | admin                 |
 | Password | Password of Opensearch                                        | admin                 |
+| InsecureSkipVerify | Skip verify SSL                                     | true                  |
