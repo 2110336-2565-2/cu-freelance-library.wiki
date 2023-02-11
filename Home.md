@@ -5,17 +5,16 @@ This repository is the go library of CU Freelance Project
 ## This library contains (v1.2.0)
 
 ### Domain
-* Common Entity
-* Common DTO
+* [Base Entity](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Base-Entity)
+* [Base DTO](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Base-DTO)
 
 ### Repository
-* Opensearch Repository
+* [Opensearch Repository](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Opensearch-Repository)
 
 ### Utils
-* Logger
-* Utils Function
-* Service Connection
-* Subscriber
-
+* [Logger Service](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Logger-Service)
+* [Utils Function](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Utils-Function)
+* [Service Connection](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Service-Connection)
+* [Subscriber](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Subscriber)
 
 last update 11 Feb 2023
