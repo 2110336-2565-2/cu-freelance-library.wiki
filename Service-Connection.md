@@ -16,7 +16,7 @@ Current support total 4 services
 ## Usage
 ### PostgreSQL
 
-return `*gorm.DB` when successfully  
+return `*gorm.DB` when successfully
 
 ```go
 db, err := gosdk.InitDatabase(PostgresDatabaseConfig, Debug)
@@ -132,10 +132,10 @@ if err != nil {
 
 **Parameters**
 
-| name                 | description          |
-|----------------------|----------------------|
+| name              | description       |
+|-------------------|-------------------|
 | Opensearch Config | Opensearch config |
-| Debug                | Enable debug mode    |
+| Debug             | Enable debug mode |
 
 
 **Configuration**
@@ -148,9 +148,9 @@ type OpensearchConfig struct {
    InsecureSkipVerify bool   `mapstructure:"skip-ssl"`
 }
 ```
-| name     | description                                                      | example               |
-|----------|------------------------------------------------------------------|-----------------------|
-| Host     | The host of the Opensearch in format ` http://hostname:port ` | http://localhost:9200 |
-| Username | Username of Opensearch                                        | admin                 |
-| Password | Password of Opensearch                                        | admin                 |
-| InsecureSkipVerify | Skip verify SSL                                     | true                  |
+| name               | description                                                   | example                |
+|--------------------|---------------------------------------------------------------|------------------------|
+| Host               | The host of the Opensearch in format ` http://hostname:port ` | https://localhost:9200 |
+| Username           | Username of Opensearch                                        | admin                  |
+| Password           | Password of Opensearch                                        | admin                  |
+| InsecureSkipVerify | Skip verify SSL                                               | true                   |
