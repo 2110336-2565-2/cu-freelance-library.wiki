@@ -2,9 +2,16 @@
 - Home
 
 # Library
-- Logger
-- Service Connection
-- Utils Function
-- Opensearch Repository
+
+## Domain
 - Common Entity
 - Common DTO
+
+## Repository
+- Opensearch Repository
+
+## Utils
+- Logger
+- Utils Function
+- Service Connection
+
