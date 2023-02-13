@@ -2,7 +2,7 @@
 
 This repository is the go library of CU Freelance Project
 
-## This library contains (v1.3.0)
+## This library contains (v1.5.0)
 
 ### Domain
 * [Base Entity](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Base-Entity)
@@ -10,6 +10,8 @@ This repository is the go library of CU Freelance Project
 
 ### Repository
 * [Opensearch Repository](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Opensearch-Repository)
+* [Redis Repository](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Redis-Repository)
+
 
 ### Utils
 * [Logger Service](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Logger-Service)
