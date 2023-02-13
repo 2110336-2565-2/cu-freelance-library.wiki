@@ -10,6 +10,7 @@
 ## Repository
 - [Opensearch Repository](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Opensearch-Repository)
 - [Redis Repository](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Redis-Repository)
+- [Gorm Repository](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Gorm-Repository)
 
 ## Utils
 - [Logger Service](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Logger-Service)
