@@ -151,6 +151,17 @@ if err := repo.FindOne(id, &entity, ...scope); err != nil{
 | entity | empty entity for receive data |         |
 | Scope  | extends scope (optional)      |         |
 
+**Example with Scope**
+
+```go
+	if err := repo.FindOne(id, &entity, func(db *gorm.DB)*gorm.DB{
+	    return db.Preload("Relationship").Where("something = ?")	
+    }).
+    Error; err != nil {
+		return err
+	}
+```
+
 ### Create
 
 create entity
