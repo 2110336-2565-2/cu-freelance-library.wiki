@@ -18,6 +18,6 @@ This repository is the go library of CU Freelance Project
 * [Utils Function](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Utils-Function)
 * [Utils Lang Function](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Utils-Lang-Function)
 * [Service Connection](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Service-Connection)
-* [Subscriber](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Subscriber)
+* [RabbitMQ](https://github.com/2110336-2565-2/cu-freelance-library/wiki/RabbitMQ)
 
 last update 18 Feb 2023
