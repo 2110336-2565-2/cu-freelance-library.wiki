@@ -13,12 +13,17 @@ This repository is the go library of CU Freelance Project
 * [Redis Repository](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Redis-Repository)
 * [Gorm Repository](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Gorm-Repository)
 
-### Utils
-* [Logger Service](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Logger-Service)
-* [Utils Function](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Utils-Function)
-* [Utils Lang Function](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Utils-Lang-Function)
+### SDK
+
 * [Service Connection](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Service-Connection)
+* [Logger Service](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Logger-Service)
 * [RabbitMQ](https://github.com/2110336-2565-2/cu-freelance-library/wiki/RabbitMQ)
 * [Jaeger](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Jaeger)
+
+
+### Utils
+
+* [Utils Function](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Utils-Function)
+* [Utils Lang Function](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Utils-Lang-Function)
 
 last update 27 Feb 2023 by Samithiwat
