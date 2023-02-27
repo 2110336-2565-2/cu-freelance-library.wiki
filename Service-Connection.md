@@ -4,12 +4,13 @@ Service connection is the function use for initialize the connection to database
 ## Supported Service Connection
 Current support total 4 services
 
-| name          | description                                 |
-|---------------|---------------------------------------------|
-| PostgreSQL    | The opensource SQL database                 |
-| Redis         | The very useful key-value database          |
-| RabbitMQ      | The message broker                          |
-| Opensearch    | The database that very efficient for search |
+| name       | description                                 |
+|------------|---------------------------------------------|
+| PostgreSQL | The opensource SQL database                 |
+| Redis      | The very useful key-value database          |
+| RabbitMQ   | The message broker                          |
+| Opensearch | The database that very efficient for search |
+| Jaeger     | The distributed tracing service             |
 
 # Getting Start
 
