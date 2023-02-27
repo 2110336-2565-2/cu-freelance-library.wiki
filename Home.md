@@ -20,4 +20,4 @@ This repository is the go library of CU Freelance Project
 * [Service Connection](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Service-Connection)
 * [RabbitMQ](https://github.com/2110336-2565-2/cu-freelance-library/wiki/RabbitMQ)
 
-last update 18 Feb 2023
+last update 27 Feb 2023 by Samithiwat
