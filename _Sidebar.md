@@ -18,4 +18,4 @@
 - [Utils Lang Function](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Utils-Lang-Function)
 - [Service Connection](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Service-Connection)
 - [RabbitMQ](https://github.com/2110336-2565-2/cu-freelance-library/wiki/RabbitMQ)
-
+- [Jaeger](https://github.com/2110336-2565-2/cu-freelance-library/wiki/Jaeger)
